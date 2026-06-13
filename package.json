@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-apisetu-gov-sebaonline",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SEBA 2018 Class X results available in DigiLocker for student account integration.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-apisetu-gov-sebaonline",
